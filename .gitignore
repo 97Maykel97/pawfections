@@ -1,0 +1,13 @@
+# macOS system files
+.DS_Store
+
+# Editor settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Sass cache and source maps
+.sass-cache/
+*.css.map
