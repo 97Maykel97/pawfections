@@ -1,0 +1,22 @@
+@use '../base/vars' as *;
+
+.nav {
+	padding: 58px 0 110px;
+	&__row {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		gap: 30px;
+		align-items: center;
+	}
+
+	&__list {
+	}
+
+	&__logo {
+		text-align: center;
+	}
+
+	&__btn {
+		text-align: right;
+	}
+}

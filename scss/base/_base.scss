@@ -1,0 +1,28 @@
+@use 'vars' as *;
+
+body {
+	font-family: 'Montserrat', sans-serif;
+	font-optical-sizing: auto;
+	font-weight: 400;
+	font-style: normal;
+	background-color: $main-bg;
+	font-style: 16px;
+	color: $main-color;
+}
+
+.container {
+	margin: 0 auto;
+	max-width: 1780px;
+	padding: 0 30px;
+	width: 100%;
+}
+
+.montserrat-font {
+	font-family: 'Montserrat', sans-serif;
+	font-optical-sizing: auto;
+}
+
+.nunito-font {
+	font-family: 'Nunito', sans-serif;
+	font-optical-sizing: auto;
+}
